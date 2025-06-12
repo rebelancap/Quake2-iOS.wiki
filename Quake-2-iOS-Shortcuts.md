@@ -67,9 +67,9 @@ If you have custom mods installed in your Documents folder:
 - URL format: `quake2://mod?mod=MODNAME`
 - Replace `MODNAME` with your mod's folder name
 
-Example for a hypothetical custom mod called "mymod":
+#### Action Quake 2
 ```
-quake2://mod?mod=mymod
+quake2://mod?mod=action
 ```
 
 ## Important Notes
@@ -83,10 +83,13 @@ quake2://mod?mod=mymod
    │   ├── pak0.pak
    │   ├── pak1.pak
    │   └── pak2.pak
-   ├── xatrix/  (optional)
+   ├── xatrix/  (optional - The Reckoning)
    │   └── pak0.pak
-   └── rogue/   (optional)
-       └── pak0.pak
+   ├── rogue/   (optional - Ground Zero)
+   │   └── pak0.pak
+   └── action/  (optional - Action Quake 2)
+       ├── pak0.pak
+       └── pak1.pak
    ```
 
 3. **First Launch**: If launching via shortcut on first run, the app may show a "missing data" alert if the game files aren't in place yet.
